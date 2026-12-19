@@ -1,0 +1,8 @@
+{
+  "name": "MoneyMate",
+  "description": "Mobile-first offline expense tracker, EMI manager, due date reminders, and OneDrive Excel sync powered by SQLite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
